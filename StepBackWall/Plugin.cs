@@ -36,7 +36,7 @@ namespace StepBackWall
         private void OnGameSceneLoaded()
         {
             if (Configuration.EnableStepBackWalls
-                && (BS_Utils.Plugin.LevelData.Mode == BS_Utils.Gameplay.Mode.None || !BS_Utils.Plugin.LevelData.GameplayCoreSceneSetupData.beatmapKey.beatmapCharacteristic.containsRotationEvents))
+                && (BS_Utils.Plugin.LevelData.Mode == BS_Utils.Gameplay.Mode.None || !BS_Utils.Plugin.LevelData.GameplayCoreSceneSetupData.beatmapKey.characteristic.ContainsRotationEvents()))
             {
                 new GameObject(PluginName).AddComponent<StepBackWallEnabler>();
             }
